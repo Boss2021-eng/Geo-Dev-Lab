@@ -18,5 +18,14 @@
 
 - Performed zonal statistical analysis on the Lagos DEM to derive elevation statistics and calculate mean elevation values across health facility locations.
 
+## Week 13:
+
+- Implemented batch processing to convert CSV files containing coordinate data into geospatial point layers and saved the outputs as GeoPackage files.
+  
+- Generated batch_summary.csv and batch_run.log to record the number of features converted and the processing status of each file.
+  
+- Batch-clipped all Nigerian administrative boundary Shapefiles to the Lagos study area boundary.
+  
+- Generated my_batch_summary.csv and my_batch_run.log to document the number of features clipped and the processing status of each Shapefile.
 
 - Performed zonal statistical analysis on the Lagos DEM to derive elevation statistics and calculate mean elevation across health facility locations.
