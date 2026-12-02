@@ -1,0 +1,7 @@
+2026-12-02 17:23:23,812 INFO Skipping akinyele.csv, output already exists
+2026-12-02 17:23:23,839 ERROR Failed on egbeda.csv: missing columns: ['latitude', 'longitude']
+2026-12-02 17:23:23,839 INFO Skipping ibadan_north.csv, output already exists
+2026-12-02 17:23:23,839 INFO Skipping ibadan_north_east.csv, output already exists
+2026-12-02 17:23:23,839 INFO Skipping ibadan_south_west.csv, output already exists
+2026-12-02 17:23:23,839 INFO Skipping ido.csv, output already exists
+2026-12-02 17:23:23,862 INFO Finished 1 files in 0.0 seconds

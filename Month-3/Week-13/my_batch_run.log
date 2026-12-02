@@ -1,0 +1,20 @@
+2026-12-02 17:40:15,442 INFO Found 14 Shapefiles
+2026-12-02 17:40:15,740 INFO Clipped nga_admin0.shp: 1 features
+2026-12-02 17:40:15,967 INFO Clipped nga_admin0_em.shp: 1 features
+2026-12-02 17:40:16,129 INFO Clipped nga_admin1.shp: 2 features
+2026-12-02 17:40:16,304 INFO Clipped nga_admin1_em.shp: 2 features
+2026-12-02 17:40:16,554 INFO Clipped nga_admin2.shp: 28 features
+2026-12-02 17:40:16,740 INFO Clipped nga_admin2_em.shp: 28 features
+2026-12-02 17:40:16,828 WARNING No features intersect the study area: nga_admin3.shp
+2026-12-02 17:40:16,880 INFO Clipped nga_admin3.shp: 0 features
+2026-12-02 17:40:16,996 WARNING No features intersect the study area: nga_admin3_em.shp
+2026-12-02 17:40:17,034 INFO Clipped nga_admin3_em.shp: 0 features
+2026-12-02 17:40:17,144 INFO Clipped nga_admincapitals.shp: 16 features
+2026-12-02 17:40:17,353 INFO Clipped nga_adminlines.shp: 72 features
+2026-12-02 17:40:17,576 INFO Clipped nga_adminlines_em.shp: 80 features
+2026-12-02 17:40:17,727 INFO Clipped nga_adminpoints.shp: 21 features
+2026-12-02 17:40:17,858 INFO Clipped nga_senatorialdistricts.shp: 6 features
+2026-12-02 17:40:17,977 INFO Clipped nga_senatorialdistricts_em.shp: 6 features
+2026-12-02 17:40:17,993 INFO Finished 14 files in 3.5 seconds
+2026-12-02 17:40:17,993 INFO Clipped layers saved to: Month-3\Week-13\clipped_nga_admin_boundaries
+2026-12-02 17:40:17,993 INFO Summary saved to: Month-3\Week-13\my_batch_summary.csv
