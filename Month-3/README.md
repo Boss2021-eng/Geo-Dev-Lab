@@ -1,32 +1,60 @@
-# Month 3: Geospatial Python Automation
+# Month 3: Geospatial Pipeline 
 ## The Question
 Which health facilities in Lagos LGA are closest to the LGAS in Lagos LGAs.
 
-## What the pipeline does
-The pipeline consists of five stages:
+## What Does the Pipeline Do?
 
-(a) Load() – Reads wards, facilities, population data, DEMs, and NDVI.
-
-(b) Prepare() – Projects the data into a consistent CRS and repairs invalid geometries.
-
-(c) Analyse() – Calculates areas, facility counts, and distances of facilities from the LGA boundaries.
-
-(d) Check() – Validates the results.
-
-(e) Export() – Exports the results as a map.
+The pipeline processes geospatial data to assess the distribution of healthcare facilities across Local Government Areas (LGAs) in Lagos State. It calculates the area of each LGA, counts healthcare facilities within each LGA, identifies the selected healthcare facility and its distance from the LGA, and validates the results before exporting them for mapping.
 
 ## How to run it
 1. Clone the repository and run `uv sync' to install the environment.
 2. Put the input files in place (see data-notes.md for sources).
 3. From the repository root: `uv run Month-3\Week-14\pipeline.py`
 
-## Inputs
+## What Are the Inputs?
 
-## Outputs
+The pipeline uses the following geospatial datasets:
 
-## Findings
+- **Lagos LGA Boundaries:** Polygon data representing the Local Government Areas in Lagos State.
+- **Lagos Administrative Boundaries:** Administrative boundary data used to define the study area.
+- **Health Facility Data:** Point data representing healthcare facilities across Lagos State.
 
-## Limitations
+## What Are the Outputs?
+
+The pipeline produces a tabular summary of healthcare facilities and their associated LGAs, including the calculated distance in kilometres (km).
+
+| S/N | LGA              | Selected Health Facility              | Distance (km) |
+| --: | ---------------- | ------------------------------------- | ------------: |
+|   0 | Agege            | Mayfair Medical Center                |          0.27 |
+|   1 | Ajeromi-Ifelodun | Cardoso Catholic Clinic               |          0.30 |
+|   2 | Alimosho         | Ogbomoshotedo Community Health Centre |          0.12 |
+|   3 | Amuwo-Odofin     | Female Prison Primary Health Center   |          1.70 |
+|   4 | Apapa            | Sacred Heart Clinic                   |          0.30 |
+|   5 | Badagry          | Sakdos Tradomedical                   |          0.16 |
+|   6 | Epe              | Papa Primary Health Care Center       |          3.24 |
+|   7 | Eti-Osa          | Baefem Specialist Hospital            |          0.77 |
+|   8 | Ibeju-Lekki      | Ibeju Health Center                   |          2.92 |
+|   9 | Ifako-Ijaiye     | Emerald Clinic                        |          0.35 |
+|  10 | Ikeja            | Alban Specialist Hospital             |          0.17 |
+|  11 | Ikorodu          | Elepe Primary Health Center           |          0.17 |
+|  12 | Kosofe           | Leye Clinic                           |          0.58 |
+|  13 | Lagos Island     | Massey Health Post                    |          0.08 |
+
+The pipeline also produces a map showing the distribution of healthcare facilities across Lagos State.
+
+## What Are the Key Findings?
+
+- The analysis identifies a selected healthcare facility for each of the 14 LGAs included in the output.
+- Lagos Island has the shortest reported distance at **0.08 km**, while Epe has the longest reported distance at **3.24 km**.
+- The results demonstrate how geospatial analysis can be used to examine the spatial distribution of healthcare facilities across administrative areas.
+
+## What Are the Limitations?
+
+- The analysis covers only the LGAs included in the output and does not represent all 20 LGAs in Lagos State.
+- The calculated distances depend on the distance measurement method and the coordinate reference system used.
+- The nearest facility based on spatial distance may not be the most accessible facility due to road networks, traffic conditions, transportation costs, or physical barriers.
+- The analysis does not account for healthcare facility capacity, service quality, staffing, or population demand.
+- The selected facility and distance should be interpreted according to the pipeline's distance calculation method.
 
 
 ## [[Week 10] (Project Link)](https://github.com/Boss2021-eng/Geo-Dev-Lab/tree/main/Month-3/Week-10)
@@ -71,8 +99,7 @@ Through this week's exercises, I gained practical experience in:
 - Generated my_batch_summary.csv and my_batch_run.log to document the number of features clipped and the processing status of each Shapefile.
 -  Performed zonal statistical analysis on the Lagos DEM to derive elevation statistics and calculate mean elevation across health facility locations.
 
-  ## [[Week 14] (Project Link)](https://github.com/Boss2021-eng/Geo-Dev-Lab/tree/main/Month-3/Week-14)
-  - Built a pipeline involving five stages for geospatial analysis
+
   
 
 
