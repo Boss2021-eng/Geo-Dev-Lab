@@ -1,4 +1,4 @@
-# Month 3: Geospatial Pipeline 
+# Month 3: Creating A Geospatial Pipeline For Automation
 ## The Question
 Which health facilities in Lagos LGA are closest to the LGAS in Lagos LGAs.
 
@@ -40,13 +40,13 @@ The pipeline produces a tabular summary of healthcare facilities and their assoc
 |  12 | Kosofe           | Leye Clinic                           |          0.58 |
 |  13 | Lagos Island     | Massey Health Post                    |          0.08 |
 
-The pipeline also produces a map showing the distribution of healthcare facilities across Lagos State.
+The pipeline also produces a [map](https://github.com/Boss2021-eng/Geo-Dev-Lab/blob/main/Month-3/Week-14/outputs/lagos_health_facilities.png) showing the distribution of healthcare facilities across Lagos State.
 
 ## What Are the Key Findings?
 
 - The analysis identifies a selected healthcare facility for each of the 14 LGAs included in the output.
 - Lagos Island has the shortest reported distance at **0.08 km**, while Epe has the longest reported distance at **3.24 km**.
-- The results demonstrate how geospatial analysis can be used to examine the spatial distribution of healthcare facilities across administrative areas.
+- The results demonstrate how geospatial analysis can be used to examine the spatial distribution of healthcare facilities across administrative areas .
 
 ## What Are the Limitations?
 
